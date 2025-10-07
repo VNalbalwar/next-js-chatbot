@@ -159,6 +159,7 @@ export default function Home() {
                 for the AI integration. Build chat interfaces like this at
                 lightspeed with shadcn-chat.
               </p>
+              
               <p className="text-muted-foreground text-sm">
                 Make sure to also checkout the shadcn-chat support component at
                 the bottom right corner.

@@ -68,7 +68,7 @@ export default function ChatSupport() {
   };
 
   return (
-    <ExpandableChat size="md" position="bottom-right">
+    <ExpandableChat size="lg" position="bottom-right">
       <ExpandableChatHeader className="bg-muted/60 flex-col text-center justify-center">
         <h1 className="text-xl font-semibold">Chat with our AI ✨</h1>
         <p>Ask any question for our AI to answer</p>
@@ -76,11 +76,11 @@ export default function ChatSupport() {
           <Button variant="secondary" onClick={() => setMessages([])}>
             New Chat
           </Button>
-          <Button variant="secondary">See FAQ</Button>
+          {/* <Button variant="secondary">See FAQ</Button> */}
         </div>
       </ExpandableChatHeader>
       <ExpandableChatBody>
-        <ChatMessageList className="bg-muted/25" ref={messagesRef}>
+        <ChatMessageList className="bg-muted/25 text-sm" ref={messagesRef}>
           {/* Initial message */}
           <ChatBubble variant="received">
             <ChatBubbleAvatar src="" fallback="🤖" />
